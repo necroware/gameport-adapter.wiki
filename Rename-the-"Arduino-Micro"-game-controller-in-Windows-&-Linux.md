@@ -32,7 +32,7 @@ micro.build.pid=0x8036
 If it **still** shows up as "Adruino Micro" in Windows, open REGEDIT.EXE and delete the key
 `HKEY_CURRENT_USER\System\CurrentControlSet\Control\MediaProperties\PrivateProperties\Joystick\OEM\VID_2341&PID_8036`
 which will reset the USB device name.
-(Sorry, I don't know how to reset USB device names in Linux.)
+(Sorry, I don't know how to reset USB device names in Linux, but it seems you could try using the command line tool `usbreset`.)
 
 ### 5. If you have several gameport adapter at hand, repeat the above steps for the 2nd, 3rd, etc. gameport adapter.
 
